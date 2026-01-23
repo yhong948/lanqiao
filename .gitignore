@@ -1,0 +1,69 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code（不想提交编辑器配置就保留；想提交可删掉这一行）
+.vscode/
+
+# JetBrains
+.idea/
+
+# clangd / tooling cache
+.clangd/
+.cache/
+
+# =========================
+# Python（蓝桥杯）
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# =========================
+# C/C++（LeetCode 本地编译）
+# =========================
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.pdb
+*.ilk
+*.exp
+
+# CMake / Make 产物
+build/
+out/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+
+# =========================
+# Other
+# =========================
+*.log
+*.tmp
+
+# 本地输入输出样例（如果你想提交样例文件，把下面两行删掉）
+input.txt
+output.txt
+
+# 临时目录
+.tmp/
